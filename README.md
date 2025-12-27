@@ -1,3 +1,5 @@
+BOOK MY SHOW SALES OVERVIEW(https://medium.com/@nithiskumar11nk/mining-of-book-my-show-c2ab2fdbbe7e)
+
 The Sales & Engagement Overview for the BookMyShow Mobile App delivers a comprehensive analysis of India’s leading entertainment ticketing platform, focusing on user behavior, revenue performance, and booking trends across movies, events, sports, and live experiences. The dashboard/app overview is designed to support data-driven decisions while reflecting the dynamic and user-centric nature of the BookMyShow ecosystem.
 
 Data Collection & Preprocessing :
